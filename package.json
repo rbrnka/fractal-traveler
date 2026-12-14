@@ -39,7 +39,7 @@
     "terser-webpack-plugin": "^5.3.16",
     "webpack": "^5.105.0",
     "webpack-cli": "^6.0.1",
-    "webpack-dev-server": "^5.2.3",
+    "webpack-dev-server": "^6.2.1",
     "webpack-ftp-upload-plugin": "^1.0.2"
   },
   "dependencies": {
